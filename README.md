@@ -28,7 +28,7 @@ Within each section, the **latest deadlines are at the top** and the soonest are
 ---
 
 <!-- TABLES:START -->
-### Browse 222 open opportunities
+### Browse 233 open opportunities
 
 - **[📚 Pre-College & Academic](#-pre-college--academic)** (24)
 - **[🔬 STEM](#-stem)** (49)
@@ -36,7 +36,7 @@ Within each section, the **latest deadlines are at the top** and the soonest are
 - **[🏛️ Leadership, Government & Law](#-leadership-government--law)** (23)
 - **[🎨 Art, Museums & Design](#-art-museums--design)** (10)
 - **[🎭 Writing, Theater, Music & Film](#-writing-theater-music--film)** (15)
-- **[🌳 Volunteering, Parks & Nature](#-volunteering-parks--nature)** (23)
+- **[🌳 Volunteering, Parks & Nature](#-volunteering-parks--nature)** (34)
 - **[🧭 College Prep](#-college-prep)** (10)
 - **[🏆 Contests & Competitions](#-contests--competitions)** (24)
 - **[🎓 Scholarships](#-scholarships)** (16)
@@ -225,14 +225,25 @@ Within each section, the **latest deadlines are at the top** and the soonest are
 | [Integrators Volunteer Program](https://momath.org/jobs/#student_integrators) · MoMath 🆕 | 9, 10, 11, 12 | 🔐 Completed geometry | School year and/or summer | Manhattan | Free | 🔁 Rolling |
 | [Kings Bay Library Volunteering](https://docs.google.com/forms/d/e/1FAIpQLSdCYtRgNTcSCie7c4DFh_FvVXoDzpM8a3jigj9colYDdtv6qA/viewform) · Brooklyn Public Library | 9, 10, 11, 12 | Open to all | Ongoing | Brooklyn | See site | 🔁 Rolling |
 | [National Community Service Awards](https://innerview.org/pages/awards/#national-award) · InnerView and Youth Service America 🆕 | 9, 10, 11, 12 (+ college) | Open to all (40+ service hours) | Service logged Jun 2026 – spring 2027 | Online | Free | Unknown (last cycle Apr 15) |
+| [Research Department Volunteers](https://www.rumcsi.org/patients-visitors/get-involved/volunteer-opportunities/) · Richmond University Medical Center 🆕 | 10, 11, 12 | 🔐 Age 16+ (two spots) | 6–12 months, 4+ hrs/week | Staten Island | Free | 🔁 Rolling |
 | [Science Internship](https://www.nybg.org/about/work-with-us/employment/) · New York Botanical Garden 🆕 | 9, 10, 11, 12 | 🔐 Ages 14–17 | Fall and spring semesters (about 5 hrs/week) | Bronx | Free | 🔁 Rolling |
+| [Summer Volunteering](https://www.nyp.org/volunteer/summer-volunteering) · NewYork-Presbyterian 🆕 | 10, 11, 12 | 🔐 Age 16+ | Summer | Various (NYC) | Free | Unknown |
+| [Tech Help Volunteers](https://www.dg-inc.org) · Digital Grandparents 🆕 | 9, 10, 11, 12 | Open to all | Sat, 2–4 PM | Manhattan (St. Agnes Library) | Free | 🔁 Rolling |
 | [Volunteer EMT Corps](https://www.jevac.org/join-now.html) · Jamaica Estates–South Bayside Volunteer Ambulance Corps 🆕 | 10, 11, 12 | 🔐 Age 15+ | At least 12 hours a month | Queens | Free | 🔁 Rolling |
 | [Volunteer Internships](https://www.dorotusa.org/volunteer/?opportunity_access=internships) · DOROT | 9, 10, 11, 12 (+ college) | Open to all | Various | Various (NYC) | See site | 🔁 Rolling |
 | [Volunteer Network](https://projecteuno.org/) · Project Euno 🆕 | 9, 10, 11, 12 | Open to all (parent consent form) | Events Dec 11, 12, 26, 30 and more | Various (NYC) | Free | Unknown |
 | [Volunteer Program](https://maimo.org/careers-and-volunteers/volunteer/) · Maimonides Medical Center · [apply](https://maimo.org/wp-content/uploads/2025/04/Minor-Application-2024.pdf) ⚠️ | 9, 10, 11, 12 | 🔐 Age 14+ | TBD (3-month session) | Brooklyn | See site | 🔁 Rolling |
 | [Volunteering at Queens Hospital Center](https://www.nychealthandhospitals.org/queens/contact/volunteer-services/) · NYC Health + Hospitals/Queens | 9, 10, 11, 12 | 🔐 Age 14+ · 🔐 100 hours within 3 months | Various | Queens | See site | — |
+| [Volunteering](https://www.calvaryhospital.org/ways-to-give/creative-ways-to-give/volunteer/) · Calvary Hospital 🆕 | 9, 10, 11, 12 | Open to all · 🎯 Bilingual students | Various | Bronx, Manhattan, Brooklyn, Queens or ✈️ Nassau and Rockland counties | Free | 🔁 Rolling |
+| [Volunteering](https://flushinghospital.org/volunteer-information/) · Flushing Hospital Medical Center 🆕 | 10, 11, 12 | 🔐 Age 16+ | Various | Queens | Free | Unknown |
+| [Volunteering](http://www.hss.edu/volunteer-in-new-york-city.asp) · Hospital for Special Surgery 🆕 | 10, 11, 12 | 🔐 Age 16+ | Various | Manhattan | Free | Unknown |
 | [Volunteering](https://lighthouseguild.org/about-us/volunteer/volunteer-opportunities/) · Lighthouse Guild · [apply](https://www.volgistics.com/od/7975) | 9, 10, 11, 12 | 🔐 Age 16+ | Various | Various (NYC) | See site | 🔁 Rolling |
+| [Volunteering](https://www.mskcc.org/about/get-involved/volunteering) · Memorial Sloan Kettering 🆕 | 10, 11, 12 | 🔐 Age 16+ (17+ for pediatrics and Caring Volunteers) | Various | Manhattan | Free | Unknown |
+| [Volunteering](https://www.mountsinai.org/locations/beth-israel/about/volunteer) · Mount Sinai Beth Israel 🆕 | 9, 10, 11, 12 | 🔐 Age 15+ | Various | Manhattan | Free | Unknown |
+| [Volunteering](https://www.mountsinai.org/locations/mount-sinai/about/volunteer/patient) · Mount Sinai Hospital 🆕 | 10, 11, 12 | 🔐 Age 16+ | Various | Manhattan | Free | Unknown |
 | [Volunteering](https://queensbotanical.org/volunteer/) · Queens Botanical Garden · [apply](https://queensbotanical.org/volunteer-form/) | 9, 10, 11, 12 | Open to all | Various | Queens | See site | 🔁 Rolling |
+| [Volunteering](https://siuh.northwell.edu/get-involved) · Staten Island University Hospital (Northwell Health) 🆕 | 10, 11, 12 | 🔐 Age 16+ | At least 100 hours, 4+ hrs/week | Staten Island | Free | 🔁 Rolling |
+| [Volunteering](https://www.tbh.org/ways-to-give/volunteering) · The Brooklyn Hospital Center 🆕 | 10, 11, 12 | 🔐 Age 16+ | 2–4 hrs/week | Brooklyn | Free | 🔁 Rolling |
 | [Youth Leadership Council](https://www.nycgovparks.org/greenthumb) · NYC Parks GreenThumb ⚠️ | 9, 10, 11, 12 | 🔐 Age 14+ · 🔐 Age 21 or under | Spring – Summer | Various (NYC) | Free | 🔁 Rolling |
 
 ## 🧭 College Prep
