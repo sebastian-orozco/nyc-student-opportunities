@@ -28,15 +28,15 @@ Within each section, the **latest deadlines are at the top** and the soonest are
 ---
 
 <!-- TABLES:START -->
-### Browse 216 open opportunities
+### Browse 222 open opportunities
 
-- **[📚 Pre-College & Academic](#-pre-college--academic)** (23)
-- **[🔬 STEM](#-stem)** (48)
+- **[📚 Pre-College & Academic](#-pre-college--academic)** (24)
+- **[🔬 STEM](#-stem)** (49)
 - **[💼 Business & Jobs](#-business--jobs)** (13)
-- **[🏛️ Leadership, Government & Law](#-leadership-government--law)** (21)
+- **[🏛️ Leadership, Government & Law](#-leadership-government--law)** (23)
 - **[🎨 Art, Museums & Design](#-art-museums--design)** (10)
 - **[🎭 Writing, Theater, Music & Film](#-writing-theater-music--film)** (15)
-- **[🌳 Volunteering, Parks & Nature](#-volunteering-parks--nature)** (21)
+- **[🌳 Volunteering, Parks & Nature](#-volunteering-parks--nature)** (23)
 - **[🧭 College Prep](#-college-prep)** (10)
 - **[🏆 Contests & Competitions](#-contests--competitions)** (24)
 - **[🎓 Scholarships](#-scholarships)** (16)
@@ -49,6 +49,7 @@ Within each section, the **latest deadlines are at the top** and the soonest are
 |---|---|---|---|---|---|---|
 | [Summer Research Program (HUSRP)](https://www.hofstra.edu/academics/summer-research-program/) · Hofstra University 🆕 | 10, 11, 12 | Open to all | Jul 6 – 31, 2027 | ✈️ Hempstead, NY | $2,250 | **Jan 26, 2027** |
 | [Yale Young Global Scholars](https://globalscholars.yale.edu/how-to-apply) · Yale University | 10, 11 | 🔐 Age 16+ by Jul 18, 2027 | Jun 20 – Jul 30, 2027 (three 2-week sessions) | ✈️ New Haven, CT | $7,000 + $80–$95 application fee · 🎓 aid | **Jan 16, 2027** |
+| [Accelerate Pre-College Programs](https://precollegeprograms.northeastern.edu/apply) · Northeastern University 🆕 | 10, 11 | Open to all | Summer 2027 | NYC (Manhattan) or ✈️ Boston, MA, London or Oakland, CA | $995–$4,995 (NYC); $6,995 (residential) | **Jan 15, 2027** priority, Feb 28 regular, Mar 15 late |
 | [College Now (Spring)](https://www.lehman.edu/college-now/how-to-apply/) · Lehman College 🆕 | 10, 11, 12 | Open to all | Jan 30 or Feb – May 2027 | Bronx or Virtual | Free | **Jan 8, 2027** |
 | [College Now](https://www.bmcc.cuny.edu/academics/success-programs/college-now/) · Borough of Manhattan Community College 🆕 | 10, 11, 12 | Open to all | Jan 9 – May 26, 2027 | Manhattan | Free | **Dec 31** |
 | [Academic Year Weekend Online Courses (Spring)](https://precollege.sps.columbia.edu/admissions/applying-pre-college-programs) · Columbia University ⚠️ | 9, 10, 11, 12 | Open to all | Sat and/or Sun, Jan 15 – Mar 21, 2027 | Virtual | $2,810 per course | **Dec 21** |
@@ -114,6 +115,7 @@ Within each section, the **latest deadlines are at the top** and the soonest are
 | [Headwaters Research Experience](https://headwatersscienceinstitute.org/science-camp/headwaters-research-experience/) · Headwaters Science Institute 🆕 | 9, 10, 11, 12 | Open to all | Jan 11 – Apr 5, 2027 | Virtual | $2,000 | 🔁 Rolling |
 | [iD Tech Summer Programs](https://www.idtech.com/summer-camps) · iD Tech 🆕 | 9, 10, 11, 12 | Open to all | Jun – Aug 2027 | Various (including NYC campuses) | Varies · 🎓 aid | 🔁 Rolling |
 | [Introduction to Artificial Intelligence](https://the-cs.org/train-course) · The Coding School | 9, 10, 11, 12 | Open to all | Sep 2026 – Apr 2027 | Virtual | $1,195 | 🔁 Rolling |
+| [Joint Science Education Project (JSEP)](https://sites.google.com/dartmouth.edu/jsep2020/how-to-apply/u-s-students) · Dartmouth College 🆕 ⚠️ | 12 | 🔐 U.S. citizens · 🔐 Completed a remote JSEP program · 🔐 Age 18 by Jun 1 | Late Jun – Jul 2027 | ✈️ Greenland | Free | Unknown (2026 cycle closed Jan 31) |
 | [Pre-College HMX Program](https://pc.hms.harvard.edu/) · Harvard Medical School | 9, 10, 11, 12 | Open to all | Various | Virtual | $1,895 | 🔁 Rolling |
 | [Science Alliance High School Program](https://www.amnh.org/learn-teach/teens/science-alliance-high-school) · American Museum of Natural History | 9, 10, 11, 12 | Open to all | Tue & Thu, Jan 7 – Mar 4, 2027 | Manhattan | $1,000 · 🎓 aid | 🔁 Rolling |
 | [Spring Program](https://www.nymathcircle.org/students) · New York Math Circle | 9, 10, 11, 12 | Open to all | Sun, Jan 10 – Apr 4, 2027 | Manhattan or Virtual | $375 virtual; $500 in person · 🎓 aid | 🔁 Rolling |
@@ -166,7 +168,9 @@ Within each section, the **latest deadlines are at the top** and the soonest are
 | [Puerto Rican/Hispanic Youth Leadership Institute](https://prhyli.org/) 🆕 | 9, 10, 11, 12 | 🔐 Puerto Rican and Hispanic students | TBD | Various | Free | 🔁 Rolling |
 | [Volunteer Network](https://www.foodandwaterwatch.org/) · Food & Water Watch · [apply](https://www.mobilize.us/fww/event/546904/) | 9, 10, 11, 12 | Open to all | Various | Virtual | See site | 🔁 Rolling |
 | [Young Men's Leadership Program](https://www.saya.org/ourprograms) · South Asian Youth Action (SAYA) 🆕 | 11 | 🔐 Male-identifying students | Thu 4:30–6:30 PM and Sat 1:30–3:30 PM | Queens | Free | 🔁 Rolling |
+| [Youth Action 50](https://www.nycservice.org/youth-action-50) · NYC Service · [apply](https://www.nycservice.org/youth-action-50-application) 🆕 | 9, 10, 11, 12 (+ up to age 21) | 🔐 Ages 14–21 | 2026–27 school year | Various (NYC) | Free | Unknown (applications open) |
 | [Youth Activism Remote Internship](https://turnup.us/internship) · TurnUp · [apply](https://docs.google.com/forms/d/e/1FAIpQLSeUZWU0oeFBF3mi5rfo_CUx-GFBH2HiQYysG3GiCm8NrlAG4A/viewform) | 9, 10, 11, 12 | Open to all | Various | Virtual | Free | 🔁 Rolling |
+| [Youth Climate Committees](https://treeage.solidarity.tech/policy-and-political-copy) · TREEage 🆕 | 9, 10, 11, 12 | Open to all | Weekly or biweekly meetings | Various | Free | Unknown |
 
 ## 🎨 Art, Museums & Design
 
@@ -220,9 +224,11 @@ Within each section, the **latest deadlines are at the top** and the soonest are
 | [Hospital Volunteering](https://www.nychealthandhospitals.org/volunteering/) · NYC Health + Hospitals | 9, 10, 11, 12 | Open to all | Various | Various (NYC) | Free | 🔁 Rolling |
 | [Integrators Volunteer Program](https://momath.org/jobs/#student_integrators) · MoMath 🆕 | 9, 10, 11, 12 | 🔐 Completed geometry | School year and/or summer | Manhattan | Free | 🔁 Rolling |
 | [Kings Bay Library Volunteering](https://docs.google.com/forms/d/e/1FAIpQLSdCYtRgNTcSCie7c4DFh_FvVXoDzpM8a3jigj9colYDdtv6qA/viewform) · Brooklyn Public Library | 9, 10, 11, 12 | Open to all | Ongoing | Brooklyn | See site | 🔁 Rolling |
+| [National Community Service Awards](https://innerview.org/pages/awards/#national-award) · InnerView and Youth Service America 🆕 | 9, 10, 11, 12 (+ college) | Open to all (40+ service hours) | Service logged Jun 2026 – spring 2027 | Online | Free | Unknown (last cycle Apr 15) |
 | [Science Internship](https://www.nybg.org/about/work-with-us/employment/) · New York Botanical Garden 🆕 | 9, 10, 11, 12 | 🔐 Ages 14–17 | Fall and spring semesters (about 5 hrs/week) | Bronx | Free | 🔁 Rolling |
 | [Volunteer EMT Corps](https://www.jevac.org/join-now.html) · Jamaica Estates–South Bayside Volunteer Ambulance Corps 🆕 | 10, 11, 12 | 🔐 Age 15+ | At least 12 hours a month | Queens | Free | 🔁 Rolling |
 | [Volunteer Internships](https://www.dorotusa.org/volunteer/?opportunity_access=internships) · DOROT | 9, 10, 11, 12 (+ college) | Open to all | Various | Various (NYC) | See site | 🔁 Rolling |
+| [Volunteer Network](https://projecteuno.org/) · Project Euno 🆕 | 9, 10, 11, 12 | Open to all (parent consent form) | Events Dec 11, 12, 26, 30 and more | Various (NYC) | Free | Unknown |
 | [Volunteer Program](https://maimo.org/careers-and-volunteers/volunteer/) · Maimonides Medical Center · [apply](https://maimo.org/wp-content/uploads/2025/04/Minor-Application-2024.pdf) ⚠️ | 9, 10, 11, 12 | 🔐 Age 14+ | TBD (3-month session) | Brooklyn | See site | 🔁 Rolling |
 | [Volunteering at Queens Hospital Center](https://www.nychealthandhospitals.org/queens/contact/volunteer-services/) · NYC Health + Hospitals/Queens | 9, 10, 11, 12 | 🔐 Age 14+ · 🔐 100 hours within 3 months | Various | Queens | See site | — |
 | [Volunteering](https://lighthouseguild.org/about-us/volunteer/volunteer-opportunities/) · Lighthouse Guild · [apply](https://www.volgistics.com/od/7975) | 9, 10, 11, 12 | 🔐 Age 16+ | Various | Various (NYC) | See site | 🔁 Rolling |
